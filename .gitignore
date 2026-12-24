@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+*.db
+*.db-*
+setup-code.txt
+ai-key.json

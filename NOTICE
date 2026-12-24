@@ -1,0 +1,7 @@
+FileClassAI
+Copyright 2026 Detlev Pacholke
+
+Licensed under the Apache License, Version 2.0, see LICENSE.
+
+The packages listed in package-lock.json are downloaded individually during setup and are
+subject to their own licenses (MIT, ISC, BSD, Apache-2.0, Unlicense, and MPL-2.0 for some build tools).
